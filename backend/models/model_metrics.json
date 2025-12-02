@@ -1,0 +1,25 @@
+{
+  "train_performance": {
+    "mae": 3.8619059922981354,
+    "rmse": 5.474053154445774,
+    "r2": 0.9923031298008622
+  },
+  "cross_validation": {
+    "cv_mae_mean": 3.8689845650106287,
+    "cv_mae_std": 0.0033815912211364704,
+    "cv_r2_mean": 0.9921609763248813,
+    "cv_r2_std": 5.3898633686089955e-05
+  },
+  "model_info": {
+    "model_type": "VotingRegressor (Ridge + XGBoost)",
+    "features": [
+      "Sex",
+      "Age",
+      "Height",
+      "Weight",
+      "Duration",
+      "Heart_Rate",
+      "Body_Temp"
+    ]
+  }
+}
